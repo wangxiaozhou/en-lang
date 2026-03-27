@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">英语学习助手</string>
+    
+    <!-- API类型选项 -->
+    <string-array name="api_type_entries">
+        <item>OpenAI</item>
+        <item>Anthropic</item>
+    </string-array>
+    <string-array name="api_type_values">
+        <item>openai</item>
+        <item>anthropic</item>
+    </string-array>
+    
+    <!-- 语音类型选项 -->
+    <string-array name="voice_type_entries">
+        <item>默认</item>
+        <item>男声</item>
+        <item>女声</item>
+    </string-array>
+    <string-array name="voice_type_values">
+        <item>default</item>
+        <item>male</item>
+        <item>female</item>
+    </string-array>
+</resources>

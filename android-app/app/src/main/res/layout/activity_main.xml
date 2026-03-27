@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 底部控制栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:paddingHorizontal="16dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+        <!-- 识物和沟通按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/askButton"
+                android:layout_width="140dp"
+                android:layout_height="70dp"
+                android:layout_marginRight="20dp"
+                android:text="识物"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:background="@drawable/rounded_button"
+                android:backgroundTint="#E91E63"
+                android:elevation="8dp"
+                android:gravity="center" />
+
+            <Button
+                android:id="@+id/voiceButton"
+                android:layout_width="140dp"
+                android:layout_height="70dp"
+                android:layout_marginLeft="20dp"
+                android:background="@drawable/rounded_button"
+                android:text="沟通"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:backgroundTint="#FF9800"
+                android:elevation="8dp"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+        <!-- 历史和设置按钮 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="8dp"
+            android:elevation="4dp">
+
+            <Button
+                android:id="@+id/historyButton"
+                android:layout_width="120dp"
+                android:layout_height="60dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/rounded_button"
+                android:drawableTop="@android:drawable/ic_menu_recent_history"
+                android:text="历史"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#9C27B0"
+                android:elevation="6dp" />
+
+            <Button
+                android:id="@+id/settingsButton"
+                android:layout_width="120dp"
+                android:layout_height="60dp"
+                android:layout_marginLeft="20dp"
+                android:background="@drawable/rounded_button"
+                android:drawableTop="@android:drawable/ic_menu_preferences"
+                android:text="设置"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#607D8B"
+                android:elevation="6dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

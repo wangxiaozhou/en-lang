@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="LLM API设置">
+        <ListPreference
+            android:key="api_type"
+            android:title="API类型"
+            android:defaultValue="openai"
+            android:entries="@array/api_type_entries"
+            android:entryValues="@array/api_type_values" />
+        <EditTextPreference
+            android:key="api_key"
+            android:title="API Key"
+            android:defaultValue="" />
+        <EditTextPreference
+            android:key="model_name"
+            android:title="模型名称"
+            android:defaultValue="gpt-4o" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="截图设置">
+        <EditTextPreference
+            android:key="screenshot_interval"
+            android:title="截图间隔(ms)"
+            android:defaultValue="500" />
+        <EditTextPreference
+            android:key="screenshot_duration"
+            android:title="截图持续时间(秒)"
+            android:defaultValue="5" />
+        <EditTextPreference
+            android:key="max_screenshots"
+            android:title="最大截图数量"
+            android:defaultValue="15" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="语音设置">
+        <ListPreference
+            android:key="voice_type"
+            android:title="语音类型"
+            android:defaultValue="default"
+            android:entries="@array/voice_type_entries"
+            android:entryValues="@array/voice_type_values" />
+    </PreferenceCategory>
+</PreferenceScreen>
